@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+body{
+    margin: 0;
+   color: #fff;
+    background: black;
+    font-family: "Share Tech", sans-serif;
+}
+header{
+    background: rgba(0, 0, 0,0.8);
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: static;
+    top: 0%;
+}
+h1{
+    color: deepskyblue;
+    font-size: 25px;
+    margin: 0px;
+}
+.button{
+    color:white;
+    margin-left: 20px;
+    text-decoration: none;
+    transition:0.3s;
+}
+.button :hover{
+color: rgb(6, 122, 122);
+}
+.home{
+   height:100vh;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   flex-direction: column;
+   text-align: center;
+   background: linear-gradient( to bottom right , black 20%, aqua );
+}
+.text{
+    font-size: 40px;
+    color:aqua;
+}
+.text2{
+    font-size: 40px;
+    margin: 10px 0 25px;
+}
+#about{
+    text-align: center;
+    padding: 60px 20px;
+}
+img{
+    border: 5px solid rgb(29, 30, 43) ;
+    border-radius: 25px;
+    box-shadow: 9px 0px 30px #fff;
+    width: 250px;
+    
+}
+.AR{
+    margin: 35px;
+    text-align: center;
+}
+#project{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+
+}
+.ab{
+    font-size: 25px;
+    margin-bottom: 20px;
+    color: aqua;
+}
+#project{
+    display: grid;
+
+}
+.contact form{
+    max-width: 400px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+}
+.contact input,.contact textarea{
+    margin: 10px 0;
+    padding: 10px;
+    border: none;
+    border-radius: 9px;
+    outline: none;
+}
+.contact button{
+    background: aqua;
+    color: black;
+    font-weight: bold;
+    padding: 11px;
+    border: none;
+    border-radius: 9px;
+    cursor: pointer;  
+}
+.our{
+    text-align: center;
+    padding: 10px 20px;
+    margin: 10px 25px;
+    color: aqua;
+}
+footer{
+    background: black;
+    text-align: center;
+    padding: 15px;
+    font-size: 15px;
+    color: grey;
+}
